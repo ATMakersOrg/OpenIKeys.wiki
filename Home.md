@@ -6,4 +6,5 @@ ATMakers.org has placed a copy here in GitHub and will be trying to create a por
 
 If you would like to be involved, please fill out [Elisa's Questionaire](https://docs.google.com/forms/d/e/1FAIpQLSdrDDLoD3AU9Zcd_ZtfQG7QUtdcdL9F0VIrDrBXa3kZHsRALg/viewform) 
 
+I've added some [Thoughts on the driver](https://github.com/ATMakersOrg/OpenIKeys/wiki/Driver-thoughts)
 This is an open Wiki - please feel free to edit to add your own IntelliKeys-specific information including how you'd like to continue using the devices.
