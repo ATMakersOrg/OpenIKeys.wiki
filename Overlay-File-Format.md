@@ -16,7 +16,7 @@ Size         | Description
 :------------|:--------
 | 2 bytes LE | **Length** The number of bytes in the command lookup table, including length and checksum. At most `0x7200`= 29184 bytes.
 | 2 bytes LE | **Checksum** A 16-bit sum of all bytes in command table.
-| **Length** bytes | The command table. It describes how membrane presses and switches should be converted to keyboard and mouse input. See tables below for encoding.
+| **Length-4** bytes | The command table. It describes how membrane presses and switches should be converted to keyboard and mouse input. See tables below for encoding.
 | 32 bytes | **Name** The name of the overlay file, encoded as command data. E.g. upper case ‘A’ is encoded as ‘Shift+A’.
 | 1 byte | *Unknown/Number* Is always 0?
 | 1 byte | **NumberOfLevels** An overlay can switch between up to 16 different modes, called levels in the code. This changes how membrane presses are converted to key inputs.
