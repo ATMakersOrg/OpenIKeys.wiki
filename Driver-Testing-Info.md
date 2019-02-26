@@ -10,3 +10,7 @@ I am sure Milo you are aware of the error, since the Control Panel function was 
 
 Even after it crashed, the overlays continue to function.  
 Tested ALL standard overlays and it is functioning for me, including the mouse emulation overlay.  
+
+2/26/19
+Pulled 3.5 and 3.5.2 patches and will upload here for historical data once I get privileges to do so. 
+Note though on a original install of 3.1 and the updated drivers it is functioning with all standard overlays. 
