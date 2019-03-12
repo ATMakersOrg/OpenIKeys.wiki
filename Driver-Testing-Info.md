@@ -14,3 +14,8 @@ Tested ALL standard overlays and it is functioning for me, including the mouse e
 2/26/19
 Pulled 3.5 and 3.5.2 patches and will upload here for historical data once I get privileges to do so. 
 Note though on a original install of 3.1 and the updated drivers it is functioning with all standard overlays. 
+
+3/11/19
+Testing by Milo Street
+
+Installed 3.5 and 3.5.2 patches on Mac running 64-bit Windows 10 in Parallels.  Overlays work and latest Control Panel (now with blue icon) seems to work and no longer gives error messages.
